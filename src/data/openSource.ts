@@ -1,5 +1,12 @@
 const openSource = [
   {
+    project: "Supabase",
+    repoUrl: "https://github.com/supabase/supabase",
+    fallbackStars: 115573,
+    description: "An open-source Postgres development platform providing a dedicated database, authentication, storage, and edge functions with instant APIs.",
+    tags: ["Postgres", "backend", "BaaS"],
+  },
+  {
     project: "FastMCP",
     repoUrl: "https://github.com/PrefectHQ/fastmcp",
     fallbackStars: 28400,
